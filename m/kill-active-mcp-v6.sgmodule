@@ -1,0 +1,21 @@
+#!name=打断连接 (MCP)
+#!desc=通过 Surge 内置 MCP（POST /v1/mcp）打断连接：cron 定时、面板手动、kill.local 请求、网络变化事件四种触发。工具链 list_requests → kill_connection / set_outbound_mode / flush_dns_cache
+#!author=mickeu
+#!category=mickeu
+#!arguments=PANEL_NAME:打断连接(MCP),REQ_NAME:请求打断连接(MCP),CRON_NAME:自动打断连接(MCP),CRON_EXP:*/30 * * * *,EVENT_NAME:网络变化打断连接(MCP),EVENT_MODE:offline,EVENT_COOLDOWN:60,RULE:.*,KILL_ALL:0,DRY:0,MAX:200,NOTIFY:1,DISMISS:2,ICON:xmark.circle,ICON-COLOR:#C5424A,SCRIPT_URL:https://raw.githubusercontent.com/mickeu/surge/main/scripts/kill-active-mcp-v3.js,TIMEOUT:15,PANEL_INTERVAL:30
+#!arguments-desc=1 为开启, 0 为关闭\n\nPANEL_NAME:\n面板名称\n若要禁用面板, 请输入 #\n\nREQ_NAME:\n通过 HTTP 请求触发打断的脚本名称\n启用后访问 http://kill.local/?rule=Telegram 即可从外部触发\n若要禁用, 请输入 #\n\nCRON_NAME:\n定时打断连接的脚本名称, 即定时自动打断开关\n若要禁用定时, 请输入 #\n\nCRON_EXP:\n定时打断连接的 cron 表达式\n分 时 日 月 周\n默认每 30 分钟执行一次\n\nEVENT_NAME:\n网络变化时打断连接的脚本名称\n监听 network-changed 事件\n若要禁用, 请输入 #\n\nEVENT_MODE:\n网络变化的触发条件\noffline = WiFi 断开或切到蜂窝时打断\nwifi = 接入 WiFi 时打断\nchange = 任何网络切换都打断\noff = 不打断只记录\n首次运行只记录基线, 不会误杀\n\nEVENT_COOLDOWN:\n两次网络变化打断的最小间隔秒数\n防止切换瞬间连续触发\n0 = 不限制\n\nRULE:\n正则表达式, 匹配连接的 rule 文本或 URL/域名\n.* 表示匹配全部\n例如 Telegram 只清 Telegram 策略的连接\n例如 (youtube|googlevideo) 清视频流\n\nKILL_ALL:\n1 = 抖动出站模式全量打断, 可断 UDP/QUIC\n0 = 按 RULE 逐条 kill_connection, 只断 TCP\n注意 1 会短暂全断并触发重连风暴\n\nDRY:\n1 = 只统计命中数量, 不实际打断\n首次调整 RULE 建议先开 1 确认范围\n\nMAX:\n单次最多打断多少条\n连接过多时防止一轮打太久被超时截断\n\nNOTIFY:\n执行后是否发送系统通知\n面板点击本身会显示结果, 只有定时和网络变化值得开\n\nDISMISS:\n通知在设定秒数后自动消失\n\nICON:\n面板图标, 填 SF Symbols 名称\n例如 scissors, bolt.horizontal.circle\n\nICON-COLOR:\n面板图标颜色, 十六进制色值\n\nSCRIPT_URL:\n脚本 raw 地址\n换到自己的仓库时只改这一行\n\nTIMEOUT:\n脚本总超时秒数\n脚本内部会自动减 2 秒提前收工, 返回已处理结果\n\nPANEL_INTERVAL:\n面板自动刷新间隔秒数\n0 = 不自动刷新, 只在打开面板时查询一次
+
+[MITM]
+hostname = %APPEND% kill.local
+
+[Rule]
+DOMAIN,kill.local,DIRECT
+
+[Script]
+{{{PANEL_NAME}}} = type=generic,script-path={{{SCRIPT_URL}}},script-update-interval=3600,timeout={{{TIMEOUT}}},argument="RULE={{{RULE}}}&KILL_ALL={{{KILL_ALL}}}&DRY={{{DRY}}}&MAX={{{MAX}}}&NOTIFY={{{NOTIFY}}}&DISMISS={{{DISMISS}}}&TIMEOUT={{{TIMEOUT}}}&ICON={{{ICON}}}&ICON-COLOR={{{ICON-COLOR}}}"
+{{{REQ_NAME}}} = type=http-request,pattern=^https?:\/\/kill\.local,script-path={{{SCRIPT_URL}}},script-update-interval=3600,timeout={{{TIMEOUT}}},argument="RULE={{{RULE}}}&KILL_ALL={{{KILL_ALL}}}&DRY={{{DRY}}}&MAX={{{MAX}}}&NOTIFY={{{NOTIFY}}}&DISMISS={{{DISMISS}}}&TIMEOUT={{{TIMEOUT}}}"
+{{{CRON_NAME}}} = type=cron,cronexp="{{{CRON_EXP}}}",script-path={{{SCRIPT_URL}}},script-update-interval=3600,timeout={{{TIMEOUT}}},argument="RULE={{{RULE}}}&KILL_ALL={{{KILL_ALL}}}&DRY={{{DRY}}}&MAX={{{MAX}}}&NOTIFY={{{NOTIFY}}}&DISMISS={{{DISMISS}}}&TIMEOUT={{{TIMEOUT}}}"
+{{{EVENT_NAME}}} = type=event,event-name=network-changed,script-path={{{SCRIPT_URL}}},script-update-interval=3600,timeout={{{TIMEOUT}}},argument="RULE={{{RULE}}}&KILL_ALL={{{KILL_ALL}}}&DRY={{{DRY}}}&MAX={{{MAX}}}&NOTIFY={{{NOTIFY}}}&DISMISS={{{DISMISS}}}&TIMEOUT={{{TIMEOUT}}}&EVENT_MODE={{{EVENT_MODE}}}&EVENT_COOLDOWN={{{EVENT_COOLDOWN}}}"
+
+[Panel]
+{{{PANEL_NAME}}} = script-name={{{PANEL_NAME}}},update-interval={{{PANEL_INTERVAL}}}

@@ -1,0 +1,30 @@
+#!name=Instagram
+#!desc=固定云端订阅，自有可审计 Instagram 增强版：清理 Web Feed、探索页和 Reels 中的明确广告对象，并拦截真机验证的 netseer 网络关联辅助探测。原生 iOS App 主链路因证书钉扎无法解密，不强行 MITM。不含第三方脚本。
+#!author=mulanshan
+#!category=海外净化
+#!tag=Instagram
+#!openUrl=https://apps.apple.com/us/app/instagram/id389801252
+#!arguments=启用调试模式:false
+#!arguments-desc=- 调试参数：[true, false]\n\n可工作范围：对 www.instagram.com 的 api/graphql、graphql/query、feed、discover、clips 响应做广告节点清理（浏览器访问）。原生 App 的 i.instagram.com 因证书钉扎无法 MITM；规则层只拦截同时带 netseer-ipaddr-assoc 标记且属于 fbcdn.net 的已验证辅助探测主机。
+#!system=ios
+#!requirement=CORE_VERSION>=20 && SYSTEM = 'iOS'
+#!date=2026-11-27
+
+# The native iOS API (i.instagram.com) uses certificate pinning. Surge's MITM is
+# rejected by the app, so the feed response cannot be decrypted or modified.
+# Only www.instagram.com (browser/web API) can be MITM'd for response cleaning;
+# Surge's built-in [MITM] auto-quic-block handles HTTP/3 fallback automatically.
+# For native app ads, block known ad/tracking auxiliary endpoints via rules instead.
+
+[Rule]
+# Live iPhone logs confirmed a changing-prefix netseer-ipaddr-assoc host under
+# fbcdn.net carries no content payload and appears in bursts during feed scroll.
+# Require both properties so unrelated Meta SDK or other ipaddr-assoc traffic
+# remains untouched.
+AND,((DOMAIN-KEYWORD,netseer-ipaddr-assoc), (DOMAIN-SUFFIX,fbcdn.net)),REJECT
+
+[Script]
+instagram.self.web.response = type=http-response,pattern=^https:\/\/www\.instagram\.com\/(?:api\/graphql\/?|graphql\/query\/?|api\/v1\/(?:feed\/|discover\/|clips\/)).*$,requires-body=1,max-size=6291456,debug={{{启用调试模式}}},script-path=https://raw.githubusercontent.com/mulanshan/surge/surge-self-v2026.11.25/rewrite/Surge/scripts/instagram/instagram-self.response.js?v=20261125-1,argument="{\"debug\":{{{启用调试模式}}}}"
+
+[MITM]
+hostname = %APPEND% www.instagram.com

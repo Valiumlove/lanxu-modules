@@ -1,0 +1,60 @@
+#!name=苹果直连 v8（仅 App Store / Apple Music / 图书 / 云上贵州直连 + 广告秒断）
+#!desc=白名单精简架构：仅对 App Store（浏览/搜索/预览视频/下载更新，含 se2 与 apptrailers）、Apple Music（流媒体与曲库，排除 tv.applemusic.com）、Apple 图书（books.apple.com / books.itunes.apple.com / apple-ibooks.cn）及中国区云上贵州（icloud.com.cn / icloud-content.com.cn / apple.com.cn）走 DIRECT 直连提速；其余苹果服务（Apple News、Apple 播客、Apple TV 策略组、定位、地图、天气、国际区 iCloud 等）完全不触碰，交由外层配置各自策略组分流；同时用 pre-matching + REJECT-NO-DROP 秒断 fides-pol 空记录域名、Apple Search Ads 归因（api-adservices.apple.com）与内置 iAd 广告。
+
+[Rule]
+# 1. 苹果无解析记录联邦学习域名、搜索广告归因与内置 iAd 广告秒断（零 DNS 查询、省掉 650ms DNS 与挂死等待）
+DOMAIN,fides-pol.apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN,api-adservices.apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,qwapi.com,REJECT-NO-DROP,pre-matching
+DOMAIN,qwapi.apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,iadsdk.apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,iad.apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN,prd-usw2-requestattribution-iad.apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,iad-apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,advp.apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN,iadcontent.apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN,iadmoo.apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN,iadworkbench.apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN,banners.itunes.apple.com,REJECT-NO-DROP,pre-matching
+DOMAIN,apple.comscoreresearch.com,REJECT-NO-DROP,pre-matching
+
+# 2. App Store 与商店资源下载直连（严格按精确子域名放行，不写宽泛 apple.com / itunes.apple.com 后缀）
+DOMAIN-SUFFIX,apps.apple.com,DIRECT
+DOMAIN,itunes.apple.com,DIRECT
+DOMAIN,iosapps.itunes.apple.com,DIRECT
+DOMAIN,osxapps.itunes.apple.com,DIRECT
+DOMAIN,pd.itunes.apple.com,DIRECT
+DOMAIN,se-edge.itunes.apple.com,DIRECT
+DOMAIN,se.itunes.apple.com,DIRECT
+DOMAIN,se2.itunes.apple.com,DIRECT
+DOMAIN,apptrailers.itunes.apple.com,DIRECT
+DOMAIN,search.itunes.apple.com,DIRECT
+DOMAIN,su.itunes.apple.com,DIRECT
+DOMAIN,ppq.apple.com,DIRECT
+DOMAIN-SUFFIX,mzstatic.com,DIRECT
+DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+
+# 3. Apple Music 曲库与无损音频流直连（显式排除归属 Apple TV 策略组的 tv.applemusic.com）
+DOMAIN-SUFFIX,music.apple.com,DIRECT
+AND,((DOMAIN-SUFFIX,applemusic.com),(NOT,((DOMAIN,tv.applemusic.com)))),DIRECT
+DOMAIN-SUFFIX,blobstore.apple.com,DIRECT
+DOMAIN,aod.itunes.apple.com,DIRECT
+DOMAIN,aod-ssl.itunes.apple.com,DIRECT
+DOMAIN,audio.itunes.apple.com,DIRECT
+DOMAIN,audio-ssl.itunes.apple.com,DIRECT
+DOMAIN,mvod.itunes.apple.com,DIRECT
+DOMAIN,streamingaudio.itunes.apple.com,DIRECT
+DOMAIN,musicstatus.itunes.apple.com,DIRECT
+DOMAIN,radio.itunes.apple.com,DIRECT
+DOMAIN,radio-services.itunes.apple.com,DIRECT
+DOMAIN,radio-activity.itunes.apple.com,DIRECT
+
+# 4. Apple 图书（Books）书城与电子书下载直连（国区同步走下方云上贵州直连）
+DOMAIN-SUFFIX,books.apple.com,DIRECT
+DOMAIN,books.itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,apple-ibooks.cn,DIRECT
+
+# 5. 中国区云上贵州 iCloud 与国内官网直连（国际区 icloud.com / apple-cloudkit.com 不碰，留给外层策略组）
+DOMAIN-SUFFIX,icloud.com.cn,DIRECT
+DOMAIN-SUFFIX,icloud-content.com.cn,DIRECT
+DOMAIN-SUFFIX,apple.com.cn,DIRECT

@@ -1,0 +1,83 @@
+#!name=经济学人去广告与界面精简
+#!desc=iPhone (4.116.0+) 与 iPad (4.106.0+) 双端通用：左上角「≡ 菜单」里「Current topics」第一项 ADBlockSetting，点开后点里面的 ADBlockSetting 卡片就是设置面板（默认英文，可切中文；自选并排序底栏、Today 首页顶栏标签、Weekly 周刊分栏，保存后优先于模块参数）；iPad 首页下拉刷新白屏修复（打开 App 后自动让它重拉远程配置，再彻底关掉重开一次生效）；默认底栏 Today / Weekly / Games / For you 四栏，首页去视频横栏、测试弹窗与广告弹窗。
+#!author=Hey-sayiwanna
+#!category=Surge去广告
+#!date=2026-12-06
+#!version=26
+#!arguments=底栏第3栏:games,自选顶部栏目:all,解锁全文与音频:1,加速视频起播:1,隐藏顶部话题栏:0,保留底栏Podcasts:0,保留底栏ForYou:1,精简首页推广栏:1,隐藏首页游戏栏:0,脚本引擎:jsc
+#!arguments-desc=可在经济学人左上角「≡ 菜单 → Current topics 第一项 ADBlockSetting」打开全中文可视化面板自由勾选并排序底栏、首页顶栏标签与 Weekly 周刊分栏（保存后优先于下方参数）：\n1. 底栏第3栏（仅 4.116.0+ 生效）：默认填 games（底栏为 Today / Weekly / Games / For you 四栏），也可填 video、shorts、podcasts，或填 video,games 组成五栏并存（iPadOS 17.4 旧版 4.106.0 底栏为客户端原生固定结构）\n2. 自选顶部栏目（手机与 iPad 通用）：默认 all 保留全部官方栏目；可按顺序填英文或中文栏目名（逗号分隔，自动保留首栏主页入口），填 0 则隐藏整个顶部栏目栏\n3. 解锁全文与音频：1=启用全文阅读、真人朗读音频及交互长文/小游戏网页去除测试弹窗与广告弹窗（默认），0=仅去广告与追踪\n4. 加速视频起播：1=启用客户端 AVPlayer 首档低码率秒开（默认），0=保持官方默认\n5. 隐藏顶部话题栏：0=保留首页顶部横向话题导航栏（默认），1=隐藏\n6. 保留底栏Podcasts：0=隐藏底栏 Podcasts 与首页播客横栏（默认），1=保留\n7. 保留底栏ForYou：1=开启底栏 For you 与个性化推荐流（默认），0=隐藏\n8. 精简首页推广栏：1=移除首页穿插的 Insider 活动预告与 Newsletter 推广栏（默认），0=保留\n9. 隐藏首页游戏栏：0=保留首页底部 Games 小游戏横栏（默认），1=隐藏\n10. 脚本引擎：jsc=极速高并发低内存（默认推荐），webview=兼容备用
+
+[Rule]
+# 广告行为画像、DoubleVerify 广告监播、WebView 测试与广告弹窗脚本、隐私合规弹窗（单次冷启动省约 490KB）、Instabug/NewRelic APM 与视频遥测秒断
+# 注意：绝不可封禁 firebaseremoteconfigrealtime.googleapis.com 或 datadome.co
+DOMAIN-SUFFIX,doubleverify.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,dv.tech,REJECT-NO-DROP,pre-matching
+DOMAIN,cmp-cdn.p.aws.economist.com,REJECT-NO-DROP,pre-matching
+DOMAIN,wall-ui-cdn.p.aws.economist.com,REJECT-NO-DROP,pre-matching
+DOMAIN,static.cloudflareinsights.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,permutive.app,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,privacy-mgmt.com,REJECT-NO-DROP,pre-matching
+DOMAIN,economist.blueconic.net,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,instabug.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,conviva.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,nr-data.net,REJECT-NO-DROP,pre-matching
+
+# 精准拦截 Amplitude 行为埋点域名，放行实验配置 vardata 与站内引导接口由下方脚本 / Map Local 接管（不加宽泛 pre-matching 以免抢断 MITM）
+DOMAIN,api.amplitude.com,REJECT-NO-DROP,pre-matching
+DOMAIN,api2.amplitude.com,REJECT-NO-DROP,pre-matching
+DOMAIN,api.eu.amplitude.com,REJECT-NO-DROP,pre-matching
+DOMAIN,api2.eu.amplitude.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,lab.amplitude.com,DIRECT
+DOMAIN-SUFFIX,lab.eu.amplitude.com,DIRECT
+DOMAIN,gs.eu.amplitude.com,DIRECT
+DOMAIN,gs.amplitude.com,DIRECT
+DOMAIN,sr-client-cfg.eu.amplitude.com,DIRECT
+DOMAIN,sr-client-cfg.amplitude.com,DIRECT
+DOMAIN-SUFFIX,amplitude.com,REJECT-NO-DROP
+DOMAIN-SUFFIX,tealiumiq.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,tiqcdn.com,REJECT-NO-DROP,pre-matching
+DOMAIN-SUFFIX,parsely.com,REJECT-NO-DROP,pre-matching
+DOMAIN,combine.asnapieu.com,REJECT-NO-DROP,pre-matching
+DOMAIN,www.google-analytics.com,REJECT-NO-DROP,pre-matching
+DOMAIN,www.googletagmanager.com,REJECT-NO-DROP,pre-matching
+
+[Header Rewrite]
+# 剥离 Amplitude vardata、Firebase Remote Config、首页/顶栏/周刊/简报 GraphQL 与内嵌长文网页的条件缓存头（防止 304 空包跳过自定义与净化）
+^https?:\/\/api\.lab(?:\.eu)?\.amplitude\.com\/(?:sdk\/(?:v2\/)?|v1\/)vardata header-del if-none-match
+^https?:\/\/api\.lab(?:\.eu)?\.amplitude\.com\/(?:sdk\/(?:v2\/)?|v1\/)vardata header-del If-None-Match
+^https?:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/economist-mobile-liskov\/ header-del if-none-match
+^https?:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/economist-mobile-liskov\/ header-del If-None-Match
+^https?:\/\/api\.economist\.com\/teg\/content\/b2c-mobile\/cp2-gateway\/graphql\?operationName=(?:FindHomepage|FindMasthead|FindTwibChannelQuery|FindEdition|FindLatestEditionId)\b header-del if-none-match
+^https?:\/\/api\.economist\.com\/teg\/content\/b2c-mobile\/cp2-gateway\/graphql\?operationName=(?:FindHomepage|FindMasthead|FindTwibChannelQuery|FindEdition|FindLatestEditionId)\b header-del If-None-Match
+^https?:\/\/api\.economist\.com\/teg\/content\/b2c-mobile\/cp2-gateway\/graphql\?operationName=(?:FindHomepage|FindMasthead|FindTwibChannelQuery|FindEdition|FindLatestEditionId)\b header-del if-modified-since
+^https?:\/\/api\.economist\.com\/teg\/content\/b2c-mobile\/cp2-gateway\/graphql\?operationName=(?:FindHomepage|FindMasthead|FindTwibChannelQuery|FindEdition|FindLatestEditionId)\b header-del If-Modified-Since
+^https?:\/\/www\.economist\.com\/(?!(?:cdn-cgi|api|_app|media-assets|engassets|content-assets)\/)(?![^?#]*\/(?:_app|data)\/)(?![^?#]*\.(?:js|mjs|css|csv|tsv|json|xml|svg|png|jpe?g|gif|webp|avif|ico|woff2?|ttf|otf|mp[34]|m4a|m3u8|ts|wasm|map)(?:[?#]|$)) header-del if-none-match
+^https?:\/\/www\.economist\.com\/(?!(?:cdn-cgi|api|_app|media-assets|engassets|content-assets)\/)(?![^?#]*\/(?:_app|data)\/)(?![^?#]*\.(?:js|mjs|css|csv|tsv|json|xml|svg|png|jpe?g|gif|webp|avif|ico|woff2?|ttf|otf|mp[34]|m4a|m3u8|ts|wasm|map)(?:[?#]|$)) header-del If-None-Match
+^https?:\/\/www\.economist\.com\/(?!(?:cdn-cgi|api|_app|media-assets|engassets|content-assets)\/)(?![^?#]*\/(?:_app|data)\/)(?![^?#]*\.(?:js|mjs|css|csv|tsv|json|xml|svg|png|jpe?g|gif|webp|avif|ico|woff2?|ttf|otf|mp[34]|m4a|m3u8|ts|wasm|map)(?:[?#]|$)) header-del if-modified-since
+^https?:\/\/www\.economist\.com\/(?!(?:cdn-cgi|api|_app|media-assets|engassets|content-assets)\/)(?![^?#]*\/(?:_app|data)\/)(?![^?#]*\.(?:js|mjs|css|csv|tsv|json|xml|svg|png|jpe?g|gif|webp|avif|ico|woff2?|ttf|otf|mp[34]|m4a|m3u8|ts|wasm|map)(?:[?#]|$)) header-del If-Modified-Since
+
+[Map Local]
+# 按官方真实 Swift Codable 结构返回空 nudges 列表覆盖本地弹窗缓存，彻底消除 gs.eu.amplitude.com 与 sr-client-cfg 启动 51 次解码失败重试
+^https?:\/\/gs(?:\.eu)?\.amplitude\.com\/sdk\/v\d+\/config(?:\?|$) data-type=text data="{\"nudges\":[],\"organization\":{\"branding\":\"\",\"guideThrottle\":{\"conditions\":[],\"enabled\":false,\"limits\":[]},\"localization\":{\"addedLocales\":[\"en\"],\"defaultLocale\":\"en\",\"enabled\":false,\"translationOutdated\":\"showDefault\",\"translationUnavailable\":\"showDefault\"},\"nudgesMutualExclusionGroups\":[],\"shareLinkParam\":\"gs-key\",\"surveyThrottle\":{\"conditions\":[],\"enabled\":false,\"limits\":[]}},\"themes\":[]}" status-code=200 header="Content-Type:application/json"
+^https?:\/\/gs(?:\.eu)?\.amplitude\.com\/sdk\/v\d+\/resource_center(?:\?|$) data-type=text data="{\"resourceCenters\":[],\"themes\":[]}" status-code=200 header="Content-Type:application/json"
+^https?:\/\/gs(?:\.eu)?\.amplitude\.com\/sdk\/v\d+\/state(?:\?|$) data-type=text data="{\"ampIdToken\":\"DisabledByEconomistPure000000000\",\"nudgeInteractions\":{}}" status-code=200 header="Content-Type:application/json"
+^https?:\/\/gs(?:\.eu)?\.amplitude\.com\/sdk\/v\d+\/(?:decide|init_config)(?:\?|$) data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+^https?:\/\/sr-client-cfg(?:\.eu)?\.amplitude\.com\/config\/ data-type=text data="{\"configs\":{\"diagnostics\":{\"iosSDK\":{\"availabilities\":{},\"sampleRate\":0}},\"sessionReplay\":{\"sr_ios_sampling_config\":{\"capture_enabled\":false},\"sr_ios_privacy_config\":{\"maskSelector\":[],\"blockSelector\":[],\"unmaskSelector\":[],\"defaultMaskLevel\":\"medium\"},\"sr_privacy_config\":{\"maskSelector\":[],\"blockSelector\":[],\"unmaskSelector\":[],\"defaultMaskLevel\":\"medium\"}},\"analyticsSDK\":{}}}" status-code=200 header="Content-Type:application/json"
+
+# 首方广告槽位 BFF 接口与网页 RUM 遥测本地 0ms 秒空
+^https?:\/\/api\.economist\.com\/eco\/user\/all\/bff\/api\/v\d+\/ads(?:\?|$) data-type=text data="{\"data\":{\"bsc\":[],\"abs\":[]}}" status-code=200 header="Content-Type:application/json"
+^https?:\/\/www\.economist\.com\/cdn-cgi\/rum(?:\?|$) data-type=text data="" status-code=204
+
+# 屏蔽 Airship 应用内广告弹窗与消息横幅（补齐 badge:0 字段匹配客户端解码）
+^https?:\/\/remote-data\.asnapieu\.com\/api\/remote-data\/ data-type=text data="{\"type\":\"in_app_message\",\"audience_match\":false}" status-code=200 header="Content-Type:application/json"
+^https?:\/\/device-api\.asnapieu\.com\/api\/user\/[^\/]+\/messages\/(?:\?|$) data-type=text data="{\"messages\":[],\"badge\":0}" status-code=200 header="Content-Type:application/json"
+
+[Script]
+# 请求层：1) 本地秒回 ADBlockSetting 设置面板，以及菜单入口点开后的话题页；2) 设置变更、或 App 上报的远程配置版本落后时，通过 Firebase 实时通道推高版本号让 App 立刻重拉
+EconomistPure-Req = type=http-request,pattern=^https?:\/\/(?:firebaseremoteconfigrealtime\.googleapis\.com\/v1\/projects\/[^\/]+\/namespaces\/firebase:streamFetchInvalidations(?:\?|$)|api\.economist\.com\/teg\/content\/b2c-mobile\/cp2-gateway\/graphql\?operationName=FindTag(?:Topic|Articles)&[^#]*(?:e5a1b10c-5e77-4a1d-9b0c-0ad6b10c5e77|adblock-setting)|video-api\.economist\.com\/events\/insider(?:\?|$)|(?:www\.)?economist\.com\/(?:interactive\/)?adblock-setting(?:\/|\?|$)),requires-body=1,max-size=65536,timeout=5,engine={{{脚本引擎}}},argument="底栏第3栏={{{底栏第3栏}}}&自选顶部栏目={{{自选顶部栏目}}}&解锁全文与音频={{{解锁全文与音频}}}&加速视频起播={{{加速视频起播}}}&隐藏顶部话题栏={{{隐藏顶部话题栏}}}&保留底栏Podcasts={{{保留底栏Podcasts}}}&保留底栏ForYou={{{保留底栏ForYou}}}&精简首页推广栏={{{精简首页推广栏}}}&隐藏首页游戏栏={{{隐藏首页游戏栏}}}",script-path=https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/EconomistPure.v24.js,script-update-interval=86400
+
+# 响应层：1) 无损合并真实 Amplitude vardata 53 项配置并按自选顺序注入底栏；2) 恢复 iPad 4.106.0 正常缓存周期根治下拉刷新白屏，菜单顶部注入纯英文 ADBlockSetting 入口，支持首页与 Weekly 顶栏标签自由筛选排序；3) 全文音频畅读、内嵌长文/问答网页拔除测试弹窗与广告弹窗及锁滚样式、首页直接删视频栏
+EconomistPure-Core = type=http-response,pattern=^https?:\/\/(?:api\.lab(?:\.eu)?\.amplitude\.com\/(?:sdk\/(?:v2\/)?|v1\/)vardata|api\.economist\.com\/(?:teg\/(?:user\/entitlements\/api\/v\d+|content\/b2c-mobile\/cp2-gateway\/graphql)|eco\/user\/all\/(?:bff\/api\/v\d+\/ads|puwilo\/api\/v\d+\/contents))|www\.economist\.com\/(?:api\/auth\/refresh(?:\?|$)|(?!(?:cdn-cgi|api|_app|media-assets|engassets|content-assets)\/)(?![^?#]*\/(?:_app|data)\/)(?![^?#]*\.(?:js|mjs|css|csv|tsv|json|xml|svg|png|jpe?g|gif|webp|avif|ico|woff2?|ttf|otf|mp[34]|m4a|m3u8|ts|wasm|map)(?:[?#]|$)))|video-api\.economist\.com\/events\/insider|firebaseremoteconfig\.googleapis\.com\/v1\/projects\/economist-mobile-liskov\/namespaces\/firebase:fetch)(?:\?|$|\/|.+)$,requires-body=1,max-size=2097152,timeout=8,engine={{{脚本引擎}}},argument="底栏第3栏={{{底栏第3栏}}}&自选顶部栏目={{{自选顶部栏目}}}&解锁全文与音频={{{解锁全文与音频}}}&加速视频起播={{{加速视频起播}}}&隐藏顶部话题栏={{{隐藏顶部话题栏}}}&保留底栏Podcasts={{{保留底栏Podcasts}}}&保留底栏ForYou={{{保留底栏ForYou}}}&精简首页推广栏={{{精简首页推广栏}}}&隐藏首页游戏栏={{{隐藏首页游戏栏}}}",script-path=https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/EconomistPure.v24.js,script-update-interval=86400
+
+[MITM]
+hostname = %APPEND% api.economist.com, www.economist.com, video-api.economist.com, firebaseremoteconfig.googleapis.com, firebaseremoteconfigrealtime.googleapis.com, remote-data.asnapieu.com, device-api.asnapieu.com, api.lab.amplitude.com, api.lab.eu.amplitude.com, gs.eu.amplitude.com, gs.amplitude.com, sr-client-cfg.eu.amplitude.com, sr-client-cfg.amplitude.com

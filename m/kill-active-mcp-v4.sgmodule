@@ -1,0 +1,20 @@
+#!name=打断连接 (MCP)
+#!desc=通过 Surge 内置 MCP（POST /v1/mcp）自动或手动打断连接：cron 定时、面板点击、访问 kill.local 触发。工具链 list_requests → kill_connection / set_outbound_mode / flush_dns_cache
+#!author=mickeu
+#!category=mickeu
+#!arguments=PANEL_NAME:打断连接(MCP),REQ_NAME:请求打断连接(MCP),CRON_NAME:自动打断连接(MCP),CRON_EXP:*/30 * * * *,RULE:.*,KILL_ALL:0,DRY:0,MAX:200,NOTIFY:1,DISMISS:2,ICON:xmark.circle,ICON-COLOR:#C5424A,SCRIPT_URL:https://raw.githubusercontent.com/mickeu/surge/main/scripts/kill-active-mcp-v2.js,TIMEOUT:15,PANEL_INTERVAL:30
+#!arguments-desc=PANEL_NAME:面板脚本名,也是 Surge 面板上显示的名字.填 # 则整个面板不注册\nREQ_NAME:HTTP 请求入口的脚本名.启用后浏览器访问 http://kill.local/?rule=Telegram&all=1&dry=1 即可从外部触发.填 # 关闭\nCRON_NAME:定时任务脚本名,这就是「自动打断」开关.填 # 只保留手动,不再自动清连接\nCRON_EXP:cron 表达式,分 时 日 月 周.默认 */30 * * * * 每 30 分钟;整点执行写 0 * * * *;每天 4 点写 0 4 * * *\nRULE:正则,匹配连接的 rule 文本(如 RULE-SET Telegram)或 URL/域名,任一命中即算.默认 .* 匹配全部.例子:Telegram 只清 Telegram 策略的连接;telegram 匹配域名含 telegram 的连接;(youtube|googlevideo) 清视频流\nKILL_ALL:1 用抖动出站模式一次性断掉全部连接,包括 UDP 和 QUIC;0 按 RULE 逐条调 kill_connection 只断 TCP.注意 1 会短暂全断并触发重连风暴\nDRY:1 只统计不发通知也不杀,用来先看 RULE 命中多少条;确认后再改 0 真跑\nMAX:单次最多杀多少条,默认 200.连接成百上千时防止一轮打太久被超时截断\nNOTIFY:1 执行后发系统通知,0 静默.面板点击本身会显示结果,只有 cron 自动跑时值得开\nDISMISS:通知自动消失的秒数,默认 2.设大一点在锁屏上能看清,设 0 交给系统默认\nICON:面板图标,SF Symbols 名称.默认 xmark.circle,可换 scissors 剪刀 bolt.horizontal.circle 等\nICON-COLOR:面板图标颜色,十六进制,默认 #C5424A 暗红\nSCRIPT_URL:脚本 raw 地址.换到自己仓库时只改这一行,模块最多 1 小时自动拉新脚本(script-update-interval)\nTIMEOUT:脚本整体超时秒数,默认 15.脚本内部会在 TIMEOUT 减 2 秒时提前收工,返回已处理的部分结果,不会白跑\nPANEL_INTERVAL:面板自动刷新间隔秒数,默认 30.设 0 则打开面板时才查一次,最省开销
+
+[MITM]
+hostname = %APPEND% kill.local
+
+[Rule]
+DOMAIN,kill.local,DIRECT
+
+[Script]
+{{{PANEL_NAME}}} = type=generic,script-path={{{SCRIPT_URL}}},script-update-interval=3600,timeout={{{TIMEOUT}}},argument="RULE={{{RULE}}}&KILL_ALL={{{KILL_ALL}}}&DRY={{{DRY}}}&MAX={{{MAX}}}&NOTIFY={{{NOTIFY}}}&DISMISS={{{DISMISS}}}&TIMEOUT={{{TIMEOUT}}}&ICON={{{ICON}}}&ICON-COLOR={{{ICON-COLOR}}}"
+{{{REQ_NAME}}} = type=http-request,pattern=^https?:\/\/kill\.local,script-path={{{SCRIPT_URL}}},script-update-interval=3600,timeout={{{TIMEOUT}}},argument="RULE={{{RULE}}}&KILL_ALL={{{KILL_ALL}}}&DRY={{{DRY}}}&MAX={{{MAX}}}&NOTIFY={{{NOTIFY}}}&DISMISS={{{DISMISS}}}&TIMEOUT={{{TIMEOUT}}}"
+{{{CRON_NAME}}} = type=cron,cronexp="{{{CRON_EXP}}}",script-path={{{SCRIPT_URL}}},script-update-interval=3600,timeout={{{TIMEOUT}}},argument="RULE={{{RULE}}}&KILL_ALL={{{KILL_ALL}}}&DRY={{{DRY}}}&MAX={{{MAX}}}&NOTIFY={{{NOTIFY}}}&DISMISS={{{DISMISS}}}&TIMEOUT={{{TIMEOUT}}}"
+
+[Panel]
+{{{PANEL_NAME}}} = script-name={{{PANEL_NAME}}},update-interval={{{PANEL_INTERVAL}}}

@@ -1,0 +1,24 @@
+#!name=小红书
+#!desc=固定云端订阅，自有可审计小红书去广告模块：仅清理白名单 Feed、搜索结果、笔记、开屏与广告资源响应中具有明确结构标志的广告。不含第三方脚本。
+#!author=mulanshan
+#!category=国内净化
+#!tag=小红书
+#!openUrl=https://apps.apple.com/cn/app/id741292507
+#!arguments=清理明确广告:true,启用调试模式:false
+#!arguments-desc=- 清理明确广告：[true, false]，只删除具有非空 ads_info / is_ad 等明确标志的条目及开屏/广告资源数组\n- 调试参数：[true, false]\n\n不修改保存/水印开关、搜索提示、系统配置、会员或账号状态，不上传请求/响应。
+#!system=ios
+#!requirement=CORE_VERSION>=20 && SYSTEM = 'iOS'
+#!date=2026-11-13
+
+[Rule]
+DOMAIN,ads-img-al.xhscdn.com,REJECT
+DOMAIN,ads-img-qc.xhscdn.com,REJECT
+DOMAIN,ads-video-al.xhscdn.com,REJECT
+DOMAIN,ads-video-qc.xhscdn.com,REJECT
+DOMAIN,t-ads.xiaohongshu.com,REJECT
+
+[Script]
+xiaohongshu.self.response = type=http-response,pattern=^https:\/\/(?:edith|rec|so|www)\.xiaohongshu\.com\/api\/sns\/v\d+\/(?:homefeed|followfeed|user\/followings\/followfeed|search\/notes|note\/(?:imagefeed|feed|videofeed)|system_service\/splash_config|ads\/resource)(?:\?.*)?$,requires-body=1,max-size=6291456,debug={{{启用调试模式}}},script-path=https://raw.githubusercontent.com/mulanshan/surge/surge-self-v2026.11.25/rewrite/Surge/scripts/xiaohongshu/xiaohongshu-self.response.js?v=20261125-1,argument="{\"cleanAds\":{{{清理明确广告}}},\"debug\":{{{启用调试模式}}}}"
+
+[MITM]
+hostname = %APPEND% edith.xiaohongshu.com, rec.xiaohongshu.com, so.xiaohongshu.com, www.xiaohongshu.com

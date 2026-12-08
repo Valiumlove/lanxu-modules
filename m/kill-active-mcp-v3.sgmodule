@@ -1,0 +1,20 @@
+#!name=打断连接 (MCP)
+#!desc=通过 Surge 内置 MCP（POST /v1/mcp）自动/手动打断连接：cron 定时、面板点击、访问 kill.local 触发。工具链 list_requests → kill_connection / set_outbound_mode / flush_dns_cache
+#!author=mickeu
+#!category=mickeu
+#!arguments=PANEL_NAME:打断连接(MCP),REQ_NAME:请求打断连接(MCP),CRON_NAME:自动打断连接(MCP),CRON_EXP:*/30 * * * *,RULE:.*,KILL_ALL:0,DRY:0,MAX:200,NOTIFY:1,DISMISS:2,ICON:xmark.circle,ICON-COLOR:#C5424A,SCRIPT_URL:https://raw.githubusercontent.com/mickeu/surge/main/scripts/kill-active-mcp-v2.js,TIMEOUT:15,PANEL_INTERVAL:30
+#!arguments-desc=RULE:正则，匹配连接的 rule 文本或 URL；.* = 全部\nKILL_ALL:1 = 抖动出站模式全量打断（含 UDP/QUIC），0 = 按 RULE 逐条 kill_connection\nDRY:1 = 只统计不杀\nMAX:单次最多杀多少条\nCRON_NAME 填 # 关闭自动打断；CRON_EXP 默认每 30 分钟\nSCRIPT_URL 可换成自己的 raw
+
+[MITM]
+hostname = %APPEND% kill.local
+
+[Rule]
+DOMAIN,kill.local,DIRECT
+
+[Script]
+{{{PANEL_NAME}}} = type=generic,script-path={{{SCRIPT_URL}}},script-update-interval=3600,timeout={{{TIMEOUT}}},argument="RULE={{{RULE}}}&KILL_ALL={{{KILL_ALL}}}&DRY={{{DRY}}}&MAX={{{MAX}}}&NOTIFY={{{NOTIFY}}}&DISMISS={{{DISMISS}}}&TIMEOUT={{{TIMEOUT}}}&ICON={{{ICON}}}&ICON-COLOR={{{ICON-COLOR}}}"
+{{{REQ_NAME}}} = type=http-request,pattern=^https?:\/\/kill\.local,script-path={{{SCRIPT_URL}}},script-update-interval=3600,timeout={{{TIMEOUT}}},argument="RULE={{{RULE}}}&KILL_ALL={{{KILL_ALL}}}&DRY={{{DRY}}}&MAX={{{MAX}}}&NOTIFY={{{NOTIFY}}}&DISMISS={{{DISMISS}}}&TIMEOUT={{{TIMEOUT}}}"
+{{{CRON_NAME}}} = type=cron,cronexp="{{{CRON_EXP}}}",script-path={{{SCRIPT_URL}}},script-update-interval=3600,timeout={{{TIMEOUT}}},argument="RULE={{{RULE}}}&KILL_ALL={{{KILL_ALL}}}&DRY={{{DRY}}}&MAX={{{MAX}}}&NOTIFY={{{NOTIFY}}}&DISMISS={{{DISMISS}}}&TIMEOUT={{{TIMEOUT}}}"
+
+[Panel]
+{{{PANEL_NAME}}} = script-name={{{PANEL_NAME}}},update-interval={{{PANEL_INTERVAL}}}
