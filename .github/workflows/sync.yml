@@ -1,0 +1,36 @@
+name: 同步模块目录
+
+on:
+  schedule:
+    # 每日 09:07 CST（01:07 UTC），与 MCPC 08:17、图标集 08:30 错开
+    - cron: '7 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-modules
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: 同步模块目录
+        run: node scripts/sync.mjs
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore: 同步模块目录 $(date -u +%F)"
+            git push
+          fi
