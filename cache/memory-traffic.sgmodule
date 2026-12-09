@@ -1,13 +1,16 @@
 #!name=内存流量Tailscale实时监控
-#!desc=显示 Surge 内存、运行时长、接口实时上下行速率和累计流量，自动识别 Tailscale 策略并展示出口、DERP、TCP/UDP 连接及在线设备。通过内置 MCP 只读获取数据，无需填写端口或密钥。
+#!desc=分区显示 Surge 内存与50 MiB参考条、精确运行时长及估算启动时间、非回环接口速率与计数明细；自动识别 Tailscale 策略，展示 IPv4/IPv6、DERP连接统计、出口、TCP/UDP、设备在线/离线/未知及路由/延迟/有单位的最近活动。内置 MCP 只读，无需端口或密钥；进入面板时检查刷新（间隔10秒）。
 #!author=许舟
-#!version=v2.1.0
+#!version=v2.2.0
 #!category=工具
 
-# 功能参考：mickeu 的 Memory Traffic 面板。
+# 功能参考：mickeu 的 Memory Traffic 面板。v2.2.0。
 # 需启用 Surge > 设置 > HTTP API > MCP（http-api-mcp = true）。
-# 面板显示时每 10 秒刷新；无 Tailscale 策略时仍显示内存、运行时长及流量。
-# 速率与累计流量为非回环接口计数合计；内存条以 50 MiB 为参考，不代表设备上限。
+# 进入面板时检查刷新（间隔10秒），脚本读取截止 7 秒；无 Tailscale 策略不影响其它分区。
+# 非回环接口计数含虚拟接口，并非账单、今日或单进程流量；最多展开 3 个接口。
+# 内存条以 50 MiB 为参考刻度，不代表设备或进程上限；启动时间由 uptime 估算。
+# 在线设备最多 6 台，离线名称最多 3 台；lastActivityAgo 无已证实单位时省略活动片段。
+# DERP 只统计已证实的 connected 字段，不猜各区域键；设备路由只依据明确 status。
 
 [Panel]
 MemoryTraffic = title="内存流量Tailscale实时监控",content="正在读取 Surge 状态…",style=info,script-name=memory-traffic,update-interval=10
