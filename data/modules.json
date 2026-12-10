@@ -252,8 +252,8 @@
    "去广告",
    "DNS"
   ],
-  "version": "10",
-  "updatedAt": "2026-12-09T12:37:08Z",
+  "version": "16",
+  "updatedAt": "2026-12-10T15:16:14Z",
   "lastChange": {
    "version": "2",
    "releasedAt": "2026-12-06T23:13:16Z",
@@ -2056,7 +2056,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/telegram-nagram-redirect.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/telegram-nagram-redirect.sgmodule",
   "repositoryUrl": "https://github.com/zhiaon/Modules",
   "isFeatured": false,
   "health": "unknown",
@@ -2064,7 +2064,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-trakt-zh-redirect",
@@ -2414,7 +2414,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/telegram-jump.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/telegram-jump.sgmodule",
   "repositoryUrl": "https://github.com/zhiaon/Modules",
   "isFeatured": false,
   "health": "ok",
@@ -2422,7 +2422,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-adguard-safari-unlock",
@@ -28335,7 +28335,7 @@
    "去广告"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-09T12:37:16Z",
+  "updatedAt": "2026-12-10T15:16:24Z",
   "lastChange": {
    "version": "1.0.0",
    "releasedAt": "2026-11-11T01:17:01Z",
@@ -44142,7 +44142,7 @@
    "去广告"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-09T12:37:20Z",
+  "updatedAt": "2026-12-10T15:16:29Z",
   "lastChange": {
    "version": "1.0.0",
    "releasedAt": "2026-11-11T00:35:16Z",
