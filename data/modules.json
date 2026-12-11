@@ -969,7 +969,7 @@
    "note": "feat(modules): activate surge-self-v2026.11.25 across all canonical modules (#65)",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/mulanshan/surge/main/rewrite/Surge/youtube-self.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/youtube-self.sgmodule",
   "repositoryUrl": "https://github.com/mulanshan/surge",
   "isFeatured": false,
   "health": "ok",
@@ -977,7 +977,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 1,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-weibo-self",
@@ -1108,7 +1108,7 @@
    "note": "feat(modules): activate surge-self-v2026.11.25 across all canonical modules (#65)",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/mulanshan/surge/main/rewrite/Surge/wechat-self.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/wechat-self.sgmodule",
   "repositoryUrl": "https://github.com/mulanshan/surge",
   "isFeatured": false,
   "health": "ok",
@@ -1116,7 +1116,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-instagram-self",
@@ -1157,7 +1157,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/mulanshan/surge/main/rewrite/Surge/instagram-self.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/instagram-self.sgmodule",
   "repositoryUrl": "https://github.com/mulanshan/surge",
   "isFeatured": false,
   "health": "ok",
@@ -1165,7 +1165,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-jd-self",
@@ -1204,7 +1204,7 @@
    "note": "feat(modules): activate surge-self-v2026.11.25 across all canonical modules (#65)",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/mulanshan/surge/main/rewrite/Surge/jd-self.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/jd-self.sgmodule",
   "repositoryUrl": "https://github.com/mulanshan/surge",
   "isFeatured": false,
   "health": "ok",
@@ -1212,7 +1212,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 1,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-camscanner-self",
@@ -1249,7 +1249,7 @@
    "note": "feat(modules): activate surge-self-v2026.11.25 across all canonical modules (#65)",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/mulanshan/surge/main/rewrite/Surge/camscanner-self.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/camscanner-self.sgmodule",
   "repositoryUrl": "https://github.com/mulanshan/surge",
   "isFeatured": false,
   "health": "ok",
@@ -1257,7 +1257,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 2,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-bilibili-self",
@@ -1336,7 +1336,7 @@
    "note": "feat(modules): activate surge-self-v2026.11.25 across all canonical modules (#65)",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/mulanshan/surge/main/rewrite/Surge/amap-self.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/amap-self.sgmodule",
   "repositoryUrl": "https://github.com/mulanshan/surge",
   "isFeatured": false,
   "health": "ok",
@@ -1344,7 +1344,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 1,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-nodeseek-checkin",
