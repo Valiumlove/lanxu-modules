@@ -17,8 +17,8 @@
    "解锁",
    "DNS"
   ],
-  "version": "23",
-  "updatedAt": "2026-12-09T12:37:08Z",
+  "version": "25",
+  "updatedAt": "2026-12-12T15:31:07Z",
   "lastChange": {
    "version": "19",
    "releasedAt": "2026-12-06T23:13:20Z",
@@ -356,8 +356,8 @@
    "去广告",
    "DNS"
   ],
-  "version": "19",
-  "updatedAt": "2026-12-08T05:00:36Z",
+  "version": "20",
+  "updatedAt": "2026-12-12T15:31:07Z",
   "lastChange": {
    "version": "18",
    "releasedAt": "2026-12-06T23:13:15Z",
