@@ -1,5 +1,5 @@
-#!name=淘宝闪购去广告与界面精简
-#!desc=v20：淘宝闪购（饿了么 12.11+）去广告：开屏、弹窗、首页金刚区角标与营销卡、信息流广告店和横幅、搜索热词、「我的」页会员横幅与推荐流、消息页推广、订单页地图上的免单 / 开卡浮标、「本单限时福利」红包和底部商品推荐。首页顶部按钮、红包助手、悦享会员卡、我的关注 · 常点的店、搜索页推荐榜单，在「我的 → 更多功能 / 全部功能 → 去广告设置」里选。底栏中间是「AI 点外卖」的：开着本模块把淘宝闪购卸载重装一次，就会变回自带的「爆红包」。Egern 必须开启 MITM 并信任证书，否则淘宝闪购会连不上。
+#!name=Hey淘宝闪购！
+#!desc=v20：支持淘宝闪购（饿了么）12.11.68。主要功能：去除开屏广告及各类弹窗广告，精简首页、搜索页、订单页和我的页面。自定义：淘宝闪购「我的 → 更多功能 / 全部功能 → 去广告设置」。
 #!author=Hey-sayiwanna
 #!homepage=https://github.com/Hey-sayiwanna/Surge-Modules
 #!icon=https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TaobaoFlash/icon.png

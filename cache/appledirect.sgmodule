@@ -1,5 +1,5 @@
-#!name=苹果直连 v8（仅 App Store / Apple Music / 图书 / 云上贵州直连 + 广告秒断）
-#!desc=白名单精简架构：仅对 App Store（浏览/搜索/预览视频/下载更新，含 se2 与 apptrailers）、Apple Music（流媒体与曲库，排除 tv.applemusic.com）、Apple 图书（books.apple.com / books.itunes.apple.com / apple-ibooks.cn）及中国区云上贵州（icloud.com.cn / icloud-content.com.cn / apple.com.cn）走 DIRECT 直连提速；其余苹果服务（Apple News、Apple 播客、Apple TV 策略组、定位、地图、天气、国际区 iCloud 等）完全不触碰，交由外层配置各自策略组分流；同时用 pre-matching + REJECT-NO-DROP 秒断 fides-pol 空记录域名、Apple Search Ads 归因（api-adservices.apple.com）与内置 iAd 广告。
+#!name=Hey苹果直连！
+#!desc=v8：支持 iPadOS 17.4（只给 iPad 用）。主要功能：App Store、Apple Music、图书和云上贵州 iCloud 直连提速，拦掉苹果搜索广告。
 
 [Rule]
 # 1. 苹果无解析记录联邦学习域名、搜索广告归因与内置 iAd 广告秒断（零 DNS 查询、省掉 650ms DNS 与挂死等待）

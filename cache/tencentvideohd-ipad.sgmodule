@@ -1,5 +1,5 @@
-#!name=腾讯视频 HD 去广告（iPad 极速专享版）v1.21
-#!desc=专为 iPad 腾讯视频 HD (QQLiveHD) 极速定制（v1.21）：顶部频道栏不再被强推新剧 / 活动专题标签；彻底移除 i.video.qq.com 请求级脚本阻塞与 config.ab 冗余拦截，根治冷启动底栏白屏；遵循 VIP 极简提速原则跳过前贴片无效拆包，仅精准净化暂停广告、开屏超时与页面/二创广告；内置腾讯视频 API 与流媒体直连免 DNS 快速通道。手机端请使用 iOS 版模块。
+#!name=Hey腾讯视频HD！
+#!desc=v1.21：支持腾讯视频 HD（iPad）9.04.90，基于 TG@ZenMoFiShi 的腾讯视频去广告修改。主要功能：去除开屏、暂停和页面广告，加快冷启动。自定义：模块参数里可隐藏个人中心「更多功能」、切换脚本引擎。
 #!arguments=drop_more:1,engine:jsc
 #!arguments-desc=drop_more: 是否隐藏个人中心底部“更多功能”区域（1=隐藏，0=保留）\nengine: 脚本引擎（jsc=默认，最快，每个请求少排队约 0.2–0.4 秒；webview=稳妥。如果 Surge 提示脚本内存过多或去广告失效，改成 webview 即可，不用重新推送）
 

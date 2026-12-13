@@ -17,8 +17,8 @@
    "解锁",
    "DNS"
   ],
-  "version": "25",
-  "updatedAt": "2026-12-12T15:31:07Z",
+  "version": "26",
+  "updatedAt": "2026-12-13T14:21:13Z",
   "lastChange": {
    "version": "19",
    "releasedAt": "2026-12-06T23:13:20Z",
@@ -65,7 +65,7 @@
    "DNS"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-08T05:00:36Z",
+  "updatedAt": "2026-12-13T14:21:13Z",
   "lastChange": {
    "version": "1.0.0",
    "releasedAt": "2026-12-06T23:13:19Z",
@@ -113,7 +113,7 @@
    "重写"
   ],
   "version": "20",
-  "updatedAt": "2026-12-08T05:00:36Z",
+  "updatedAt": "2026-12-13T14:21:13Z",
   "lastChange": {
    "version": "7",
    "releasedAt": "2026-12-06T23:13:18Z",
@@ -158,7 +158,7 @@
    "解锁"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-08T05:00:36Z",
+  "updatedAt": "2026-12-13T14:21:13Z",
   "lastChange": {
    "version": "1.0.0",
    "releasedAt": "2026-12-06T23:13:18Z",
@@ -253,7 +253,7 @@
    "DNS"
   ],
   "version": "16",
-  "updatedAt": "2026-12-10T15:16:14Z",
+  "updatedAt": "2026-12-13T14:21:13Z",
   "lastChange": {
    "version": "2",
    "releasedAt": "2026-12-06T23:13:16Z",
@@ -357,7 +357,7 @@
    "DNS"
   ],
   "version": "20",
-  "updatedAt": "2026-12-12T15:31:07Z",
+  "updatedAt": "2026-12-13T14:21:13Z",
   "lastChange": {
    "version": "18",
    "releasedAt": "2026-12-06T23:13:15Z",
@@ -404,7 +404,7 @@
    "DNS"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-08T05:00:36Z",
+  "updatedAt": "2026-12-13T14:21:13Z",
   "lastChange": {
    "version": "1.0.0",
    "releasedAt": "2026-12-06T23:13:14Z",
@@ -831,7 +831,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/part%21%21/AffiliateMarketing.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/affiliatemarketing.sgmodule",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "isFeatured": false,
   "health": "unknown",
@@ -839,7 +839,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-po0-firewall-offset",
@@ -1361,8 +1361,8 @@
    "签到",
    "定时任务"
   ],
-  "version": "v1.0.1",
-  "updatedAt": "2026-12-08T05:00:36Z",
+  "version": "v1.0.3",
+  "updatedAt": "2026-12-13T14:21:13Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-12-04T11:08:44Z",
@@ -20008,7 +20008,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partM/QuanMinShengHuo.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/quanminshenghuo.sgmodule",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "isFeatured": false,
   "health": "unknown",
@@ -20016,7 +20016,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-abc",
@@ -27993,7 +27993,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partB/ZhangShangJingCai.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/zhangshangjingcai.sgmodule",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "isFeatured": false,
   "health": "unknown",
@@ -28001,7 +28001,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-baicizhan",
@@ -29619,7 +29619,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partT/Thunder.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/thunder.sgmodule",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "isFeatured": false,
   "health": "unknown",
@@ -29627,7 +29627,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 1,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-tianfumobilebank",
@@ -35123,7 +35123,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partB/LeKe.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/leke.sgmodule",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "isFeatured": false,
   "health": "unknown",
@@ -35131,7 +35131,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-bing-3",
@@ -42456,7 +42456,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partX/MiDu.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/midu.sgmodule",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "isFeatured": false,
   "health": "unknown",
@@ -42464,7 +42464,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-miyoushe",
@@ -42496,7 +42496,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partX/MiYouShe.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/miyoushe.sgmodule",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "isFeatured": false,
   "health": "unknown",
@@ -42504,7 +42504,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-seewowhiteboard5",
@@ -44038,7 +44038,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partW/BenLaiShengHuo.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/benlaishenghuo.sgmodule",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "isFeatured": false,
   "health": "unknown",
@@ -44046,7 +44046,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-gaodingdesign",
@@ -44077,7 +44077,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partW/GaoDingDesign.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/gaodingdesign.sgmodule",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "isFeatured": false,
   "health": "unknown",
@@ -44085,7 +44085,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 1,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-netease",
