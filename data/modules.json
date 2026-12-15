@@ -17,8 +17,8 @@
    "解锁",
    "DNS"
   ],
-  "version": "26",
-  "updatedAt": "2026-12-13T14:21:13Z",
+  "version": "28",
+  "updatedAt": "2026-12-15T20:12:10Z",
   "lastChange": {
    "version": "19",
    "releasedAt": "2026-12-06T23:13:20Z",
@@ -356,8 +356,8 @@
    "去广告",
    "DNS"
   ],
-  "version": "20",
-  "updatedAt": "2026-12-13T14:21:13Z",
+  "version": "21",
+  "updatedAt": "2026-12-15T20:12:10Z",
   "lastChange": {
    "version": "18",
    "releasedAt": "2026-12-06T23:13:15Z",
@@ -9229,7 +9229,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/porntube/modules/porntube.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/porntube.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -9237,7 +9237,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 1,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-bilibili-global",
@@ -9743,7 +9743,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/tlsm.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/tlsm.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -9751,7 +9751,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-haijiao",
@@ -9822,7 +9822,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/qishe/qishe.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/qishe.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -9830,7 +9830,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-luolita",
@@ -9862,7 +9862,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/luolita/modules/luolita.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/luolita.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -9870,7 +9870,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-fi11",
@@ -9902,7 +9902,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/hvvj0/fi11.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/fi11.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -9910,7 +9910,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-klx",
@@ -9941,7 +9941,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/klx.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/klx.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -9949,7 +9949,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-huanyu",
@@ -9986,7 +9986,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/huanyu/modules/huanyu.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/huanyu.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "unknown",
@@ -9994,7 +9994,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-huangguo",
@@ -10156,7 +10156,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/KuGou.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/kugou.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -10164,7 +10164,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-worldcup-surge",
@@ -45605,7 +45605,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/itunes/xgn.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/xgn.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -45613,7 +45613,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-javhd-2",
@@ -45724,7 +45724,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/insav.tv.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/insav-tv.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -45732,7 +45732,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-google-search-for-bdm",
@@ -46238,7 +46238,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/itunes/bbaabbyy.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/bbaabbyy.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -46246,7 +46246,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-adblock",
@@ -46559,7 +46559,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/ins.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/ins.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -46567,7 +46567,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-insav",
@@ -46599,7 +46599,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/insav-tv/modules/insav.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/insav.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -46607,7 +46607,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-google-search-for-amap",
@@ -48338,7 +48338,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/xv.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/xv.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -48346,7 +48346,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-xfbs",
@@ -48377,7 +48377,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/xfbs.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/xfbs.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -48385,7 +48385,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-autoipv6",
@@ -48841,7 +48841,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/xjh51/modules/xjh51.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/xjh51.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -48849,7 +48849,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-weather",
@@ -49387,7 +49387,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/ydm2.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/ydm2.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -49395,7 +49395,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-ydm",
@@ -49428,7 +49428,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/ydm.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/ydm.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -49436,7 +49436,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-adrivecheckin-token-test",
@@ -49664,7 +49664,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/yyjy1.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/yyjy1.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -49672,7 +49672,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-spotify-2",
@@ -55595,7 +55595,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/AGC.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/agc.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -55603,7 +55603,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-qzoneadblock",
@@ -55714,7 +55714,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/1808/1808.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/1808.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -55722,7 +55722,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-wechatadblock",
@@ -55793,7 +55793,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/TgRedirect.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/tgredirect.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -55801,7 +55801,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-ximalaya",
@@ -55874,7 +55874,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/Reven.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/reven.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -55882,7 +55882,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-meituan",
@@ -55955,7 +55955,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/Hanxiucao/6lpu5.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/6lpu5.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -55963,7 +55963,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-rrsp",
@@ -55992,7 +55992,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/RRSP.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/rrsp.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -56000,7 +56000,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 2,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-toplt",
@@ -56029,7 +56029,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/TOPlt.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/toplt.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -56037,7 +56037,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-mini-program-ddgksf2013",
@@ -56148,7 +56148,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/CADReader.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/cadreader.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -56156,7 +56156,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-mjtv",
@@ -56188,7 +56188,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/MJTV.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/mjtv.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -56196,7 +56196,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-mgsp",
@@ -56229,7 +56229,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/MGSP.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/mgsp.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -56237,7 +56237,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 1,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-carrot",
@@ -56269,7 +56269,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/carrot.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/carrot.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "unknown",
@@ -56277,7 +56277,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-webadblock",
@@ -56389,7 +56389,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/AppraveTask.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/appravetask.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -56397,7 +56397,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-mini-program-fmz200",
@@ -56706,7 +56706,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/qiyoushe/modules/qiyoushequ.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/qiyoushequ.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -56714,7 +56714,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-google-search-for-ojad",
@@ -56937,7 +56937,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/m3u8/91anwang.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/91anwang.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -56945,7 +56945,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-harness-enhance",
@@ -57254,7 +57254,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/speedtest.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/speedtest.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -57262,7 +57262,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-surge-takeover-mode-default",
@@ -57328,7 +57328,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/kd.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/kd.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -57336,7 +57336,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-tangtoutiao",
@@ -57365,7 +57365,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/lsp/Tangtoutiao.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/tangtoutiao.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -57373,7 +57373,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-google-search-for-zdic",
@@ -57523,7 +57523,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/lanjiyin.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/lanjiyin.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -57531,7 +57531,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-imgur-direct-link",
@@ -57639,7 +57639,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/skbz.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/skbz.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -57647,7 +57647,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-linearitcurve",
@@ -57679,7 +57679,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/linearitcurve.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/linearitcurve.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "unknown",
@@ -57687,7 +57687,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-surge-block-quic-all-proxy",
@@ -57832,7 +57832,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/m3u8/m3u8.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/m3u8.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -57840,7 +57840,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-google-search-for-pkgsdl",
@@ -57953,7 +57953,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/lsp/MJGS.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/mjgs.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -57961,7 +57961,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-google-search-for-marriott",
@@ -58109,7 +58109,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/pear.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/pear.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -58117,7 +58117,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-jtsp",
@@ -58150,7 +58150,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/jtsp.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/jtsp.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -58158,7 +58158,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-lovekey",
@@ -58187,7 +58187,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/Yu9191/Rewrite/main/lovekey.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/lovekey.sgmodule",
   "repositoryUrl": "https://github.com/Yu9191/Rewrite",
   "isFeatured": false,
   "health": "ok",
@@ -58195,7 +58195,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-google-search-for-marriottcn",
