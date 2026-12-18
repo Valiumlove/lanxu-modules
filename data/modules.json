@@ -112,8 +112,8 @@
    "DNS",
    "重写"
   ],
-  "version": "28",
-  "updatedAt": "2026-12-17T07:04:43Z",
+  "version": "29",
+  "updatedAt": "2026-12-18T06:27:30Z",
   "lastChange": {
    "version": "7",
    "releasedAt": "2026-12-06T23:13:18Z",
@@ -404,7 +404,7 @@
    "DNS"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-13T14:21:13Z",
+  "updatedAt": "2026-12-18T06:27:30Z",
   "lastChange": {
    "version": "1.0.0",
    "releasedAt": "2026-12-06T23:13:14Z",
@@ -857,7 +857,7 @@
    "定时任务"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-08T05:00:36Z",
+  "updatedAt": "2026-12-18T06:27:30Z",
   "lastChange": {
    "version": "1.0.0",
    "releasedAt": "2026-12-06T11:01:02Z",
