@@ -1,5 +1,5 @@
 #!name=Hey腾讯视频HD！
-#!desc=v1.21：支持腾讯视频 HD（iPad）9.04.90，基于 TG@ZenMoFiShi 的腾讯视频去广告修改。主要功能：去除开屏、暂停和页面广告，加快冷启动。自定义：模块参数里可隐藏个人中心「更多功能」、切换脚本引擎。
+#!desc=v1.22：支持腾讯视频 HD（iPad）9.04.90，基于 TG@ZenMoFiShi 的腾讯视频去广告修改。主要功能：去除开屏、暂停和页面广告，加快冷启动。自定义：模块参数里可隐藏个人中心「更多功能」、切换脚本引擎。
 #!arguments=drop_more:1,engine:jsc
 #!arguments-desc=drop_more: 是否隐藏个人中心底部“更多功能”区域（1=隐藏，0=保留）\nengine: 脚本引擎（jsc=默认，最快，每个请求少排队约 0.2–0.4 秒；webview=稳妥。如果 Surge 提示脚本内存过多或去广告失效，改成 webview 即可，不用重新推送）
 
@@ -16,6 +16,11 @@ DOMAIN,omgid.qq.com,REJECT-NO-DROP
 DOMAIN,apd-pcdnvodstat.teg.tencent-cloud.net,REJECT-NO-DROP
 DOMAIN,iacc.rec.qq.com,REJECT-NO-DROP
 DOMAIN,trace.inlong.qq.com,REJECT-NO-DROP
+DOMAIN,pgdt.gtimg.cn,REJECT-NO-DROP,pre-matching
+DOMAIN,pgdt.ugdtimg.com,REJECT-NO-DROP,pre-matching
+DOMAIN,adsmind.gdtimg.com,REJECT-NO-DROP,pre-matching
+DOMAIN,adsmind.ugdtimg.com,REJECT-NO-DROP,pre-matching
+DOMAIN,qzs.gdtimg.com,REJECT-NO-DROP,pre-matching
 # 腾讯视频核心接口、鉴权起播与流媒体 CDN 免 DNS 直连快速通道（跳过 GEOIP CN 同步解析锁，消除并发排队）
 DOMAIN,i.video.qq.com,DIRECT
 DOMAIN,iacc.qq.com,DIRECT
@@ -50,7 +55,7 @@ DOMAIN,galileotelemetry.tencent.com,DIRECT
 ^https?:\/\/(?!fairplay\.)[^\/]+\.l\.qq\.com\/ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [Script]
-TxVideoHD-Binary-Resp = type=http-response,pattern=^https?:\/\/(?:i\.video\.qq\.com\/|iacc\.qq\.com\/|bypass\.video\.qq\.com\/[^?]*)(?:\?.*)?$,requires-body=1,binary-body-mode=1,max-size=1048576,timeout=8,engine={{{engine}}},argument="drop_more={{{drop_more}}}&own_splash=0",script-path=https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.ipad.v1.21.js,script-update-interval=86400
+TxVideoHD-Binary-Resp = type=http-response,pattern=^https?:\/\/(?:i\.video\.qq\.com\/|iacc\.qq\.com\/|bypass\.video\.qq\.com\/[^?]*)(?:\?.*)?$,requires-body=1,binary-body-mode=1,max-size=1048576,timeout=8,engine={{{engine}}},argument="drop_more={{{drop_more}}}&own_splash=0",script-path=https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.ipad.v1.22.js,script-update-interval=86400
 
 [MITM]
 hostname = %INSERT% -fairplay.l.qq.com, i.video.qq.com, iacc.qq.com, bypass.video.qq.com, *.l.qq.com

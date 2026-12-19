@@ -65,7 +65,7 @@
    "DNS"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-13T14:21:13Z",
+  "updatedAt": "2026-12-19T06:03:52Z",
   "lastChange": {
    "version": "1.0.0",
    "releasedAt": "2026-12-06T23:13:19Z",
@@ -158,7 +158,7 @@
    "解锁"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-14T15:30:48Z",
+  "updatedAt": "2026-12-19T06:03:52Z",
   "lastChange": {
    "version": "1.0.0",
    "releasedAt": "2026-12-06T23:13:18Z",
@@ -1361,8 +1361,8 @@
    "签到",
    "定时任务"
   ],
-  "version": "v1.0.3",
-  "updatedAt": "2026-12-13T14:21:13Z",
+  "version": "v1.8.0",
+  "updatedAt": "2026-12-19T06:03:52Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-12-04T11:08:44Z",
