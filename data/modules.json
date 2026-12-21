@@ -1426,7 +1426,7 @@
    "note": "Soul 签到模块：扩大抓包域名与路径匹配",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/mickeu/surge/main/SoulCheckin.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/soulcheckin.sgmodule",
   "repositoryUrl": "https://github.com/mickeu/surge",
   "isFeatured": false,
   "health": "ok",
@@ -1434,7 +1434,7 @@
   "py": null,
   "hasPanel": true,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-95598",
@@ -1537,7 +1537,7 @@
    "面板"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-08T05:00:36Z",
+  "updatedAt": "2026-12-21T07:06:19Z",
   "lastChange": {
    "version": "1.0.0",
    "releasedAt": "2026-12-02T19:00:50Z",
