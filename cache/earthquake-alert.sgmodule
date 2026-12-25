@@ -1,6 +1,6 @@
 #!name=地震速报（中国地震台网）
 #!desc=中国地震台网速报提醒：按手动填写的位置与半径筛选地震事件，为新事件发送带系统声音的通知。这是震后速报，不是震前预警；脚本不能读取手机 GPS。
-#!author=Minis
+#!author=zhiaon
 #!version=v1.2.2
 #!category=工具
 #!arguments=最低震级:4,通知:true,位置:-,半径:300,播报:true

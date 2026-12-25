@@ -1,6 +1,6 @@
 #!name=App Store降价提醒
 #!desc=监测指定应用在指定地区的 App Store 本体价格：首次静默建立基线，之后降价才通知，面板显示当前价格与更新时间。
-#!author=许舟
+#!author=zhiaon
 #!version=v1.0.1
 #!category=工具
 #!arguments=应用列表:-,默认地区:CN,通知:true,请求节点:-,降价阈值:0

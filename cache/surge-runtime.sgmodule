@@ -1,6 +1,6 @@
 #!name=Surge 运行监控
 #!desc=Surge 运行监控卡片：显示运行时长、启动时间、配置重载、物理内存、采样峰值与活动连接；20 秒内连点两次刷新才会重启引擎。需 Surge iOS 6 以上并开启 http-api-mcp。
-#!author=许舟
+#!author=zhiaon
 #!version=v1.2.1
 #!category=网络
 

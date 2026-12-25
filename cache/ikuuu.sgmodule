@@ -1,6 +1,6 @@
 #!name=iKuuu 每日签到
 #!desc=iKuuu 每日签到：按设定时间签到，另有每 10 分钟本地补签检查；Cookie 失效时等待重新登录，当天成功后不重复提交，可选通知服务器回执与剩余流量。
-#!author=Yjwj205 / 许舟（Surge 移植）
+#!author=zhiaon
 #!version=v1.3.1
 #!category=工具
 #!icon=calendar.badge.checkmark

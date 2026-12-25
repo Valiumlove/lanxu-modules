@@ -2,7 +2,7 @@
 #!desc=彩云天气净化与会员解锁：拦截广告请求，清空首页活动与推荐位，改写会员接口返回长期 SVIP，为卫星云图与 48 小时预报请求补充鉴权头。
 #!version=v1.0.1
 #!category=解锁
-#!author=Minis (移植自 6otho/Loon_tool + chxm1023/Rewrite)
+#!author=zhiaon
 #!homepage=https://github.com/6otho/Loon_tool
 
 [Rule]

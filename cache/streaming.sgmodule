@@ -1,6 +1,6 @@
 #!name=流媒体解锁
 #!desc=流媒体解锁检测：对每个策略组发真实请求，逐平台显示 Netflix、Disney+、YouTube、Prime Video、Spotify、HBO Max、Hulu、Paramount+、Peacock、Viu、Abema、巴哈动画疯、B站港澳台与 ChatGPT、Claude、Gemini 的实际可见地区。
-#!author=许舟
+#!author=zhiaon
 #!version=v1.3.1
 #!category=网络
 #!icon=lock.open.fill

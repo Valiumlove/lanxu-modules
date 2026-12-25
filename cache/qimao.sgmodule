@@ -1,7 +1,7 @@
 #!name=七猫小说去广告
 #!version=v1.1.6
 #!desc=七猫小说去广告：拦截广告 SDK、广告素材与统计回传域名，保留正文与书籍数据。
-#!author=许舟
+#!author=zhiaon
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/SevenCat.png
 #!category=去广告
 #!openUrl=https://apps.apple.com/app/id1387717110

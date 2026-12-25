@@ -2,7 +2,7 @@
 #!desc=移除音频广告并恢复歌手列表正常展示，可选移除底栏创建按钮、关闭 Apple 设备接力；通过百度翻译 API 将非中文歌词汉化。
 #!category=去广告
 #!version=v1.0.0
-#!author=6otho, app2smile, 001ProMax (Minis 转换)
+#!author=zhiaon
 #!homepage=https://github.com/6otho/Loon_tool
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Spotify.png
 #!arguments=tab:true,useractivity:true,appid:"",securityKey:""

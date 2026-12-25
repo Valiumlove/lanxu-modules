@@ -1361,8 +1361,8 @@
    "签到",
    "定时任务"
   ],
-  "version": "v1.9.4",
-  "updatedAt": "2026-12-20T06:04:46Z",
+  "version": "v2.0.0",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-12-04T11:08:44Z",
@@ -1627,7 +1627,7 @@
    "定时任务"
   ],
   "version": "v1.0.5",
-  "updatedAt": "2026-12-08T05:00:36Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.5",
    "releasedAt": "2026-12-02T00:09:44Z",
@@ -1780,7 +1780,7 @@
    "重写"
   ],
   "version": "v1.27.2",
-  "updatedAt": "2026-12-08T05:00:36Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.27.2",
    "releasedAt": "2026-12-01T00:56:09Z",
@@ -1918,7 +1918,7 @@
    "面板"
   ],
   "version": "v2.2.0",
-  "updatedAt": "2026-12-09T12:37:08Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v2.1.0",
    "releasedAt": "2026-11-28T02:56:32Z",
@@ -2002,7 +2002,7 @@
    "去广告"
   ],
   "version": "v1.0.0",
-  "updatedAt": "2026-12-08T05:00:36Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.0",
    "releasedAt": "2026-11-28T01:10:58Z",
@@ -2079,7 +2079,7 @@
   },
   "tags": [],
   "version": "v1.0.0",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.0",
    "releasedAt": "2026-11-28T01:10:57Z",
@@ -2120,7 +2120,7 @@
    "定时任务"
   ],
   "version": "v1.0.0",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.0",
    "releasedAt": "2026-11-28T01:10:57Z",
@@ -2160,7 +2160,7 @@
    "定时任务"
   ],
   "version": "v1.0.0",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.0",
    "releasedAt": "2026-11-28T01:10:57Z",
@@ -2200,7 +2200,7 @@
    "去广告"
   ],
   "version": "v1.0.0",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.0",
    "releasedAt": "2026-11-28T01:10:57Z",
@@ -2240,7 +2240,7 @@
    "重写"
   ],
   "version": "v1.0.0",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.0",
    "releasedAt": "2026-11-28T01:10:56Z",
@@ -2320,7 +2320,7 @@
    "重写"
   ],
   "version": "v1.0.0",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.0",
    "releasedAt": "2026-11-28T01:10:56Z",
@@ -2361,7 +2361,7 @@
    "重写"
   ],
   "version": "v1.0.0",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.0",
    "releasedAt": "2026-11-28T01:10:56Z",
@@ -2439,7 +2439,7 @@
    "解锁"
   ],
   "version": "v1.0.0",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.0",
    "releasedAt": "2026-11-28T01:10:55Z",
@@ -2476,7 +2476,7 @@
   },
   "tags": [],
   "version": "v1.0.0",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.0",
    "releasedAt": "2026-11-28T01:10:55Z",
@@ -2513,7 +2513,7 @@
   },
   "tags": [],
   "version": "v1.0.0",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.0",
    "releasedAt": "2026-11-28T01:10:55Z",
@@ -2553,7 +2553,7 @@
    "解锁"
   ],
   "version": "v1.0.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-11-27T23:43:32Z",
@@ -2594,7 +2594,7 @@
    "定时任务"
   ],
   "version": "v1.0.2",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.2",
    "releasedAt": "2026-11-27T11:24:01Z",
@@ -2636,7 +2636,7 @@
    "解锁"
   ],
   "version": "v1.3.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.3.1",
    "releasedAt": "2026-11-27T05:49:11Z",
@@ -2675,7 +2675,7 @@
    "面板"
   ],
   "version": "v1.2.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.2.1",
    "releasedAt": "2026-11-27T05:49:11Z",
@@ -2715,7 +2715,7 @@
    "去广告"
   ],
   "version": "v1.0.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-11-27T05:49:11Z",
@@ -2754,7 +2754,7 @@
    "定时任务"
   ],
   "version": "v1.0.2",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.2",
    "releasedAt": "2026-11-27T05:49:11Z",
@@ -2796,7 +2796,7 @@
    "重写"
   ],
   "version": "v1.1.6",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.1.6",
    "releasedAt": "2026-11-27T05:49:10Z",
@@ -2836,7 +2836,7 @@
    "去广告"
   ],
   "version": "v1.0.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-11-27T05:49:10Z",
@@ -2875,7 +2875,7 @@
    "面板"
   ],
   "version": "v1.3.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.3.1",
    "releasedAt": "2026-11-27T05:49:10Z",
@@ -2915,7 +2915,7 @@
    "定时任务"
   ],
   "version": "v1.0.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-11-27T05:49:10Z",
@@ -2955,7 +2955,7 @@
    "定时任务"
   ],
   "version": "v1.0.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-11-27T05:49:10Z",
@@ -2994,7 +2994,7 @@
    "面板"
   ],
   "version": "v1.2.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.2.1",
    "releasedAt": "2026-11-27T05:49:09Z",
@@ -3033,7 +3033,7 @@
    "面板"
   ],
   "version": "v1.1.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.1.1",
    "releasedAt": "2026-11-27T05:49:09Z",
@@ -3072,7 +3072,7 @@
    "面板"
   ],
   "version": "v1.1.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.1.1",
    "releasedAt": "2026-11-27T05:49:09Z",
@@ -3155,7 +3155,7 @@
    "定时任务"
   ],
   "version": "v1.3.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.3.1",
    "releasedAt": "2026-11-27T05:49:08Z",
@@ -3197,7 +3197,7 @@
    "重写"
   ],
   "version": "v1.4.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.4.1",
    "releasedAt": "2026-11-27T05:49:08Z",
@@ -3237,7 +3237,7 @@
    "定时任务"
   ],
   "version": "v1.1.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.1.1",
    "releasedAt": "2026-11-27T05:49:08Z",
@@ -3276,7 +3276,7 @@
    "面板"
   ],
   "version": "v1.1.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.1.1",
    "releasedAt": "2026-11-27T05:49:08Z",
@@ -3316,7 +3316,7 @@
    "DNS"
   ],
   "version": "v1.0.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-11-27T05:49:07Z",
@@ -3355,7 +3355,7 @@
    "面板"
   ],
   "version": "v1.1.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.1.1",
    "releasedAt": "2026-11-27T05:49:07Z",
@@ -3396,7 +3396,7 @@
    "定时任务"
   ],
   "version": "v1.4.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.4.1",
    "releasedAt": "2026-11-27T05:49:07Z",
@@ -3436,7 +3436,7 @@
    "定时任务"
   ],
   "version": "v1.2.2",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.2.2",
    "releasedAt": "2026-11-27T05:49:07Z",
@@ -3476,7 +3476,7 @@
    "定时任务"
   ],
   "version": "v1.0.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-11-27T05:49:06Z",
@@ -3516,7 +3516,7 @@
    "DNS"
   ],
   "version": "v3.7.3",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v3.7.3",
    "releasedAt": "2026-11-27T05:49:06Z",
@@ -3555,7 +3555,7 @@
    "去广告"
   ],
   "version": "v1.0.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-11-27T05:49:06Z",
@@ -3595,7 +3595,7 @@
    "定时任务"
   ],
   "version": "v1.0.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v1.0.1",
    "releasedAt": "2026-11-27T05:49:05Z",
@@ -3634,7 +3634,7 @@
    "面板"
   ],
   "version": "v0.1.1",
-  "updatedAt": "2026-12-08T05:00:37Z",
+  "updatedAt": "2026-12-25T07:35:10Z",
   "lastChange": {
    "version": "v0.1.1",
    "releasedAt": "2026-11-27T05:49:05Z",

@@ -2,7 +2,7 @@
 #!desc=将 Apple Push 与相关 CDN 域名及 IP 网段流量分流至 Proxy 策略组。
 #!version=v1.0.0
 #!category=工具
-#!author=未提供（Minis 转换）
+#!author=zhiaon
 #!homepage=未提供（本地原件）
 
 [Rule]

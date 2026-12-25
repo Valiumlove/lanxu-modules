@@ -3,7 +3,7 @@
 #!version=v1.0.5
 #!category=工具
 #!openUrl=https://tieba.baidu.com
-#!author=Minis
+#!author=zhiaon
 #!homepage=https://manual.nssurge.com/scripting/overview.html
 #!icon=https://tieba.baidu.com/favicon.ico
 #!arguments=auto_sign:true,auto_capture:true,sign_time:0 8 * * *

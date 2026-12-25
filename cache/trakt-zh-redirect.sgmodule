@@ -2,7 +2,7 @@
 #!desc=为 Trakt 电影、剧集与单集详情补全简体中文标题和简介，并在简介中添加 Infuse、Forward 与 Rex 搜索跳转链接。
 #!version=v1.0.0
 #!category=影视
-#!author=6otho (Minis 转换)
+#!author=zhiaon
 #!homepage=
 
 [Script]

@@ -1,6 +1,6 @@
 #!name=版本更新雷达
 #!desc=版本更新雷达：监测指定 GitHub 仓库的 Release，首次静默建立基线，之后出现新版本才通知并在面板列出。
-#!author=许舟
+#!author=zhiaon
 #!version=v1.0.1
 #!category=工具
 #!arguments=仓库列表:-,测试版:false,通知:true,请求节点:-,GitHub令牌:-

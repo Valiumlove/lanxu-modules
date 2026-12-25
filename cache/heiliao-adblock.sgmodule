@@ -2,7 +2,7 @@
 #!desc=拦截黑料网各线路的统计与广告域名请求，并覆盖网页请求的 Accept-Encoding 头，避免响应被压缩后无法处理。
 #!version=v1.0.0
 #!category=去广告
-#!author=怎么肥事 (Minis 转换)
+#!author=zhiaon
 #!homepage=
 
 [URL Rewrite]

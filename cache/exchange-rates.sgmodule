@@ -1,6 +1,6 @@
 #!name=汇率显示面板
 #!desc=汇率面板：显示 1 单位外币等于多少基准货币，小面值币种自动按 100 或 1000 单位显示，并标注数据更新时间。
-#!author=许舟
+#!author=zhiaon
 #!version=v1.1.1
 #!category=工具
 #!arguments=基准货币:CNY,目标货币:USD;EUR;GBP;JPY;HKD;TWD;KRW;SGD;THB;AUD;CAD;CHF;TRY;INR;MYR;IDR;PHP;NZD;AED;VND,请求节点:-
