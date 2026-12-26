@@ -59886,7 +59886,7 @@
    "note": "",
    "changelog": ""
   },
-  "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/block/AdvertisingPlus.sgmodule",
+  "rawUrl": "https://raw.githubusercontent.com/Valiumlove/lanxu-modules/main/m/advertisingplus.sgmodule",
   "repositoryUrl": "https://github.com/blankmagic/Surge",
   "isFeatured": false,
   "health": "ok",
@@ -59894,7 +59894,7 @@
   "py": null,
   "hasPanel": false,
   "dupe": 0,
-  "source": "author"
+  "source": "mirror"
  },
  {
   "id": "mod-wikiwand",
